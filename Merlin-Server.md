@@ -96,7 +96,7 @@ Microsoft Windows [Version 10.0.16299.64]
 #### control
 The `control` sub-command is used to provide the agent with instructions on controlling itself and/or its configuration. There are several control types to include:
 * [sleep](#sleep)
-* [kill](#kill)
+* [kill](#agent-kill)
 * [padding](#padding)
 * [maxretry](#maxretry)
 ##### sleep
@@ -108,9 +108,36 @@ Merlin» agent control c1090dbc-f2f7-4d90-a241-86e0c0217786 sleep 15s
 Merlin» [-]Created job npMYqwASOD for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
 ```
 
-##### kill
-The `kill` control type is used to change the amount of time that an agent will sleep before checking in again. The default is 30 seconds. The values provided to this command are written in a time format. For example, `30s` is 30 seconds and `60m` is 60 minutes. There is no response on the CLI after the instruction has been provided to the agent. You can verify the setting was changed using the `agent info` command.
+##### agent-kill
+The `kill` control type instructs the agent to exit or die. There is no response on the CLI after the instruction has been provided to the agent. This command is also an alias for agent -> kill -> <agent ID>
 
+Example:
+```
+Merlin» agent control c1090dbc-f2f7-4d90-a241-86e0c0217786 kill
+Merlin» [-]Created job gKqQnLEBLI for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
+```
+
+##### padding
+The `padding` control type is used to change the _maximum_ size of a message's padding. A random value between 0 and the maximum padding value is selected on a per message basis and added to the end of each message. This is used in an attempt to evade detection when a program looks for messages with same size beaconing out. The default is 4096. There is no response on the CLI after the instruction has been provided to the agent. You can verify the setting was changed using the `agent info` command.
+Example:
+```
+Merlin» agent control c1090dbc-f2f7-4d90-a241-86e0c0217786 padding 8192
+Merlin» [-]Created job wlGTwgtqNx for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
+```
+##### maxretry
+The `maxretry` control type is used to change the _maximum_ number of failed login an agent will allow before the agent quits. For the sake of this conversation, a login means establishing contact with a Merlin Server and receiving no errors. The default is 7. There is no response on the CLI after the instruction has been provided to the agent. You can verify the setting was changed using the `agent info` command.
+Example:
+```
+Merlin» agent control c1090dbc-f2f7-4d90-a241-86e0c0217786 maxretry 50
+Merlin» [-]Created job utpISXXXbl for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
+```
+### kill
+The `kill` control type instructs the agent to exit or die. There is no response on the CLI after the instruction has been provided to the agent. This command is also an alias for agent -> control -> <agent ID> -> kill. This is the shortest way to quickly kill an agent.
+
+```
+Merlin» agent kill c1090dbc-f2f7-4d90-a241-86e0c0217786
+Merlin» [-]Created job goaRNhTVTT for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
+```
 ### exit
 The `exit` command is used to exit out of the Merlin Server application. This is also an alias for the `quit` command.
 
