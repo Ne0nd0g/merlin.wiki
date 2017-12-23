@@ -7,7 +7,9 @@ Go is slightly unique due to the way it imports packages. Simply forking Merlin 
 An excelent blog post by [Scott Mansfield](https://github.com/ScottMansfield) can be found [here](https://blog.sgmansfield.com/2016/06/working-with-forks-in-go/).
 
 # Pull Requests
-Pull requests should be submitted to the `dev` branch. All pull request will require a review.
+* Pull requests (PR) should be submitted to the `dev` branch
+* Be sure to pull down any changes from `dev` prior to creating a PR
+* All pull request will require a review and approval prior to being accepted and merged into `dev`
 
 # Contributors
 Thank you to everyone that has contributed to Merlin. Your contributions help keep Merlin great and valuable.
