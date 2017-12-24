@@ -10,6 +10,9 @@ An excelent blog post by [Scott Mansfield](https://github.com/ScottMansfield) ca
 * Pull requests (PR) should be submitted to the `dev` branch
 * Be sure to pull down any changes from `dev` prior to creating a PR
 * All pull request will require a review and approval prior to being accepted and merged into `dev`
+* Ensure all code is free from spelling and grammatical errors
+* Ensure code passes `golint`
+* Ensure code compiles without errors
 
 # Contributors
 Thank you to everyone that has contributed to Merlin. Your contributions help keep Merlin great and valuable.
