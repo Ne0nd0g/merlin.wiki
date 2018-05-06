@@ -1,9 +1,9 @@
 # Merlin
+<a href="https://github.com/Ne0nd0g/merlin"><img src="https://i.imgur.com/4iKuvuj.jpg" align="middle" height="30%" width="30%"></a>
+
 Merlin is a post-exploit Command & Control (C2) tool, also known as a Remote Access Tool (RAT), that communicates using the HTTP/2 protocol. This tool was the result of my work evaluating HTTP/2 in a paper titled [_Practical Approach to Detecting and Preventing Web Application Attacks over HTTP/2_](https://www.sans.org/reading-room/whitepapers/protocols/practical-approach-detecting-preventing-web-application-attacks-http-2-36877). Merlin is also my first attempts at learning [Golang](https://golang.org/).
 
 >This tool is intended to be used during research and authorized testing.
-
-![Merlin Logo](https://i.imgur.com/4iKuvuj.jpg)
 
 [![asciicast](https://asciinema.org/a/166722.png)](https://asciinema.org/a/166722&speed=2)
 
