@@ -3,7 +3,7 @@ Merlin is a post-exploit Command & Control (C2) tool, also known as a Remote Acc
 
 >This tool is intended to be used during research and authorized testing.
 
-[Merlin Logo](https://i.imgur.com/4iKuvuj.jpg)
+![Merlin Logo](https://i.imgur.com/4iKuvuj.jpg)
 
 [![asciicast](https://asciinema.org/a/166722.png)](https://asciinema.org/a/166722&speed=2)
 
