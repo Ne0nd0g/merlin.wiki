@@ -1,4 +1,4 @@
-#Server Logging
+# Server Logging
 Merlin creates a log of server activities that are saved at `data/log/merlinServerLog.txt`.
 An example of the server log file:
 ```
@@ -13,7 +13,7 @@ An example of the server log file:
 [2017-12-17 03:30:58.634935594 +0000 UTC m=+327.034647953]Shutting down Merlin Server due to user input
 ```
 
-#Agent Logging
+# Agent Logging
 When an agent checks in to Merlin, a directory is created for it based on the Agent's UUID in the `data/agents` directory. A log file of agent activity is created in the new directory in the `agent_log.txt` file.
 
 An example of the `data/agents/209342db-ce7c-49e8-883f-0ee4da7d266d/agent_log.txt` file:
