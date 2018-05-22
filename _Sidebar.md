@@ -1,0 +1,16 @@
+# Main
+* [Home](https://github.com/Ne0nd0g/merlin/wiki)
+* [FAQ](https://github.com/Ne0nd0g/merlin/wiki/FAQ)
+# Quick Start
+* [Agent](https://github.com/Ne0nd0g/merlin/wiki/Agent-Execution-Quick-Start-Guide)
+
+# Merlin Server
+* [Commands](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server)
+* [Logging](https://github.com/Ne0nd0g/merlin/wiki/Logging)
+# Merlin Agent
+* [Commands](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Agent)
+* [Logging](https://github.com/Ne0nd0g/merlin/wiki/Logging)
+
+# Misc
+* [Building from source](https://github.com/Ne0nd0g/merlin/wiki/Building)
+* [Contributing](https://github.com/Ne0nd0g/merlin/wiki/Contributions)
