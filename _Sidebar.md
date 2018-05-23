@@ -7,7 +7,7 @@
 # Merlin Server
 * Commands
   * [Command Line Flags](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server)
-  * [Main Menu](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server)
+  * [Main Menu](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server-Main-Menu)
   * [Agent Menu]()
   * [Module Menu]()
 * [Logging](https://github.com/Ne0nd0g/merlin/wiki/Logging)
