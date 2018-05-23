@@ -16,5 +16,5 @@
 * [Logging](https://github.com/Ne0nd0g/merlin/wiki/Logging)
 
 # Misc
-* [Building or Running from source](https://github.com/Ne0nd0g/merlin/wiki/Building)
+* [Building or Running from source](https://github.com/Ne0nd0g/merlin/wiki/Building-or-Running-from-Source)
 * [Contributing](https://github.com/Ne0nd0g/merlin/wiki/Contributions)
