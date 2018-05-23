@@ -6,10 +6,10 @@
 
 # Merlin Server
 * Commands
-  * [Command Line Flags](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server)
+  * [Command Line Flags](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server-Command-Line-Flags)
   * [Main Menu](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server-Main-Menu)
-  * [Agent Menu]()
-  * [Module Menu]()
+  * [Agent Menu](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server-Agent-Menu)
+  * [Module Menu](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server-Module-Menu)
 * [Logging](https://github.com/Ne0nd0g/merlin/wiki/Logging)
 # Merlin Agent
 * [Command Line Flags](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Agent)
