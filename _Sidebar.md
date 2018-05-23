@@ -5,10 +5,14 @@
 * [Agent](https://github.com/Ne0nd0g/merlin/wiki/Agent-Execution-Quick-Start-Guide)
 
 # Merlin Server
-* [Commands](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server)
+* Commands
+  * [Command Line Flags](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server)
+  * [Main Menu](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server)
+  * [Agent Menu]()
+  * [Module Menu]()
 * [Logging](https://github.com/Ne0nd0g/merlin/wiki/Logging)
 # Merlin Agent
-* [Commands](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Agent)
+* [Command Line Flags](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Agent)
 * [Logging](https://github.com/Ne0nd0g/merlin/wiki/Logging)
 
 # Misc
