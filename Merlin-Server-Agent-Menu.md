@@ -69,6 +69,7 @@ Microsoft Windows [Version 10.0.16299.64]
 
 ## back
 The `back` command is used to leave the Agent menu and return back to the [Main menu](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server-Main-Menu).
+
 Example:
 ```
 Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» back
@@ -171,6 +172,7 @@ Merlin» [-]Created job goaRNhTVTT for agent c1090dbc-f2f7-4d90-a241-86e0c021778
 
 ## main
 The `main` command is used to leave the Agent menu and return back to the [Main menu](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server-Main-Menu). It is an alias for the [back](#back) command.
+
 Example:
 ```
 Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» main
