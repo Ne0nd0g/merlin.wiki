@@ -44,3 +44,145 @@ Example:
 Merlin[module][Invoke-Mimikatz]» main
 Merlin»
 ```
+
+## reload
+The `reload` command is used to clear out all of a module's configurable options and return its settings to the default state.
+
+Example:
+```
+Merlin[module][Invoke-Mimikatz]» reload
+Merlin[module][Invoke-Mimikatz]»
+```
+
+## run
+The `run` command is used to execute the module on the agent configured for the module's [agent](#set-agent) value.
+
+Example:
+```
+Merlin[module][Invoke-Mimikatz]» run
+Merlin[module][Invoke-Mimikatz]» [-]Created job iReycchrck for agent ebf1b1d2-44d5-4f85-86f5-cae112600870
+[+]Results for job iReycchrck
+[+]
+  .#####.   mimikatz 2.1 (x64) built on Nov 10 2016 15:31:14
+ .## ^ ##.  "A La Vie, A L'Amour"
+ ## / \ ##  /* * *
+ ## \ / ##   Benjamin DELPY `gentilkiwi` ( benjamin@gentilkiwi.com )
+ '## v ##'   http://blog.gentilkiwi.com/mimikatz             (oe.eo)
+  '#####'                                     with 20 modules * * */
+<snip>
+Merlin[module][Invoke-Mimikatz]»
+```
+
+## set
+The `set` command is used to set the value for one of the module's configurable options. This command is used by specifying the name of the option that should be set followed by a value. Tab completion is enabled and provides a list of all configurable options.
+
+Example:
+```
+Merlin[module][Invoke-Mimikatz]» set DumpCerts true
+[+]DumpCerts set to true
+Merlin[module][Invoke-Mimikatz]»
+```
+
+### set agent
+The `agent` _option_ for every module must be set in order for it have a target to execute on. By default, the module is configured with a blank value of `00000000-0000-0000-0000-000000000000`. To set an agent, provide the agent's ID (tab completion enabled).
+
+Example:
+```
+Merlin[module][Invoke-Mimikatz]» set agent c1090dbc-f2f7-4d90-a241-86e0c0217786
+[+]agent set to c1090dbc-f2f7-4d90-a241-86e0c0217786
+Merlin[module][Invoke-Mimikatz]»
+```
+
+The special value `all` can be provided and instructs Merlin to execute the module on all agents. When this value is provided, the module's agent option is set to all F's like: `ffffffff-ffff-ffff-ffff-ffffffffffff`
+
+Example:
+```
+Merlin[module][Invoke-Mimikatz]» set agent all
+[+]agent set to ffffffff-ffff-ffff-ffff-ffffffffffff
+Merlin[module][Invoke-Mimikatz]»
+```
+
+## show
+The `show` command is used to retrieve information about the module itself. This command uses additional options to specify what information should be retrieved.
+
+Options:
+* [info](#info)
+* [options](#options)
+
+### info
+The `info` sub-command for the `show` command is used to print all of the information about a module to the screen. This information includes items such as module's name, authors, credits, description, notes, and configurable options.
+
+Example:
+```
+Merlin[module][Invoke-Mimikatz]» show info
+Module:
+        Invoke-Mimikatz
+Platform:
+        windows\x64\PowerShell
+Authors:
+        Russel Van Tuyl (@Ne0nd0g)
+Credits:
+        Joe Bialek (@JosephBialek)
+        Benjamin Delpy (@gentilkiwi)
+Description:
+        This script leverages Mimikatz 2.0 and Invoke-ReflectivePEInjection to reflectively load Mimikatz completely in memory. This allows you to do things such as dump credentials without ever writing the mimikatz binary to disk. The script has a ComputerName parameter which allows it to be executed against multiple computers. This script should be able to dump credentials from any version of Windows through Windows 8.1 that has PowerShell v2 or higher installed.
+
+Agent: 00000000-0000-0000-0000-000000000000
+
+Module options(Invoke-Mimikatz)
+
+      NAME     |                VALUE                 | REQUIRED |          DESCRIPTION
++--------------+--------------------------------------+----------+--------------------------------+
+  Agent        | 00000000-0000-0000-0000-000000000000 | true     | Agent on which to run module
+               |                                      |          | Invoke-Mimikatz
+  DumpCreds    | true                                 | false    | [Switch]Use mimikatz to dump
+               |                                      |          | credentials out of LSASS.
+  DumpCerts    |                                      | false    | [Switch]Use mimikatz to export
+               |                                      |          | all private certificates
+               |                                      |          | (even if they are marked
+               |                                      |          | non-exportable).
+  Command      |                                      | false    | Supply mimikatz a custom
+               |                                      |          | command line. This works
+               |                                      |          | exactly the same as running
+               |                                      |          | the mimikatz executable
+               |                                      |          | like this: mimikatz
+               |                                      |          | "privilege::debug exit" as an
+               |                                      |          | example.
+  ComputerName |                                      | false    | Optional, an array of
+               |                                      |          | computernames to run the
+               |                                      |          | script on.
+
+Notes: This is part of the PowerSploit project https://github.com/PowerShellMafia/PowerSploit
+```
+
+### options
+The `options` sub-command for the `show` command is used to print _only_ the configurable options along with their current value.
+
+```
+Merlin[module][Invoke-Mimikatz]» show options
+
+Agent: 00000000-0000-0000-0000-000000000000
+
+Module options(Invoke-Mimikatz)
+
+      NAME     |                VALUE                 | REQUIRED |          DESCRIPTION
++--------------+--------------------------------------+----------+--------------------------------+
+  Agent        | 00000000-0000-0000-0000-000000000000 | true     | Agent on which to run module
+               |                                      |          | Invoke-Mimikatz
+  DumpCreds    | true                                 | false    | [Switch]Use mimikatz to dump
+               |                                      |          | credentials out of LSASS.
+  DumpCerts    |                                      | false    | [Switch]Use mimikatz to export
+               |                                      |          | all private certificates
+               |                                      |          | (even if they are marked
+               |                                      |          | non-exportable).
+  Command      |                                      | false    | Supply mimikatz a custom
+               |                                      |          | command line. This works
+               |                                      |          | exactly the same as running
+               |                                      |          | the mimikatz executable
+               |                                      |          | like this: mimikatz
+               |                                      |          | "privilege::debug exit" as an
+               |                                      |          | example.
+  ComputerName |                                      | false    | Optional, an array of
+               |                                      |          | computernames to run the
+               |                                      |          | script on.
+```
