@@ -1,6 +1,7 @@
 # Main
 * [Home](https://github.com/Ne0nd0g/merlin/wiki)
 * [FAQ](https://github.com/Ne0nd0g/merlin/wiki/FAQ)
+* [Blog Posts](https://github.com/Ne0nd0g/merlin/wiki/Blog-Posts)
 # Quick Start
 * [Agent](https://github.com/Ne0nd0g/merlin/wiki/Agent-Execution-Quick-Start-Guide)
 
