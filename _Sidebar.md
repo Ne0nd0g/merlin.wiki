@@ -15,6 +15,7 @@
 # Merlin Agent
 * [Command Line Flags](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Agent)
 * [Logging](https://github.com/Ne0nd0g/merlin/wiki/Logging)
+* [TLS Certificates](https://github.com/Ne0nd0g/merlin/wiki/TLS-Certificates)
 
 # Misc
 * [Building or Running from source](https://github.com/Ne0nd0g/merlin/wiki/Building-or-Running-from-Source)
