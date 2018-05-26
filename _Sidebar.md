@@ -12,10 +12,12 @@
   * [Agent Menu](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server-Agent-Menu)
   * [Module Menu](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Server-Module-Menu)
 * [Logging](https://github.com/Ne0nd0g/merlin/wiki/Logging)
+* [TLS Certificates](https://github.com/Ne0nd0g/merlin/wiki/TLS-Certificates)
+
 # Merlin Agent
 * [Command Line Flags](https://github.com/Ne0nd0g/merlin/wiki/Merlin-Agent)
+* [JavaScript Agent](https://github.com/Ne0nd0g/merlin/wiki/JavaScript-Agent)
 * [Logging](https://github.com/Ne0nd0g/merlin/wiki/Logging)
-* [TLS Certificates](https://github.com/Ne0nd0g/merlin/wiki/TLS-Certificates)
 
 # Misc
 * [Building or Running from source](https://github.com/Ne0nd0g/merlin/wiki/Building-or-Running-from-Source)
