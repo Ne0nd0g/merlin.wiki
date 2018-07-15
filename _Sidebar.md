@@ -4,6 +4,7 @@
 * [Blog Posts](https://github.com/Ne0nd0g/merlin/wiki/Blog-Posts)
 # Quick Start
 * [Agent](https://github.com/Ne0nd0g/merlin/wiki/Agent-Execution-Quick-Start-Guide)
+* [Server](https://github.com/Ne0nd0g/merlin/wiki/Server-Execution-Quick-Start-Guide)
 
 # Merlin Server
 * Commands
