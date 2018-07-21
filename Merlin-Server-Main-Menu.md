@@ -28,6 +28,8 @@ Merlin C2 Server (version 0.5.0 Beta)
            | for Empire users               |
   quit     | Exit and close the Merlin      |
            | server                         |
+  remove   | Remove or delete a DEAD agent  |
+           | from the server                |
   sessions | List all agents session        |
            | information. Alias for MSF     |
            | users                          |
