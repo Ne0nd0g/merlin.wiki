@@ -9,9 +9,11 @@ Merlin[module][Invoke-Mimikatz]» help
   COMMAND |          DESCRIPTION           |           OPTIONS
 +---------+--------------------------------+------------------------------+
   back    | Return to the main menu        |
+  info    | Show information about a       |
+          | module                         |
   main    | Return to the main menu        |
-  reload  | Reloads the module to a fresh
-          | clean state
+  reload  | Reloads the module to a fresh  |
+          | clean state                    |
   run     | Run or execute the module      |
   set     | Set the value for one of the   | <option name> <option value>
           | module's options               |
@@ -21,6 +23,7 @@ Merlin[module][Invoke-Mimikatz]» help
 
 Available commands:
 * [back](#back)
+* [info](#info)
 * [main](#main)
 * [reload](#reload)
 * [run](#run)
@@ -34,6 +37,51 @@ Example:
 ```
 Merlin[module][Invoke-Mimikatz]» back
 Merlin»
+```
+## info
+The `info` command command is used to print all of the information about a module to the screen. This information includes items such as module's name, authors, credits, description, notes, and configurable options. This is an alias for the `show info` command.
+
+Example:
+```
+Merlin[module][Invoke-Mimikatz]» show info
+Module:
+        Invoke-Mimikatz
+Platform:
+        windows\x64\PowerShell
+Authors:
+        Russel Van Tuyl (@Ne0nd0g)
+Credits:
+        Joe Bialek (@JosephBialek)
+        Benjamin Delpy (@gentilkiwi)
+Description:
+        This script leverages Mimikatz 2.0 and Invoke-ReflectivePEInjection to reflectively load Mimikatz completely in memory. This allows you to do things such as dump credentials without ever writing the mimikatz binary to disk. The script has a ComputerName parameter which allows it to be executed against multiple computers. This script should be able to dump credentials from any version of Windows through Windows 8.1 that has PowerShell v2 or higher installed.
+
+Agent: 00000000-0000-0000-0000-000000000000
+
+Module options(Invoke-Mimikatz)
+
+      NAME     |                VALUE                 | REQUIRED |          DESCRIPTION
++--------------+--------------------------------------+----------+--------------------------------+
+  Agent        | 00000000-0000-0000-0000-000000000000 | true     | Agent on which to run module
+               |                                      |          | Invoke-Mimikatz
+  DumpCreds    | true                                 | false    | [Switch]Use mimikatz to dump
+               |                                      |          | credentials out of LSASS.
+  DumpCerts    |                                      | false    | [Switch]Use mimikatz to export
+               |                                      |          | all private certificates
+               |                                      |          | (even if they are marked
+               |                                      |          | non-exportable).
+  Command      |                                      | false    | Supply mimikatz a custom
+               |                                      |          | command line. This works
+               |                                      |          | exactly the same as running
+               |                                      |          | the mimikatz executable
+               |                                      |          | like this: mimikatz
+               |                                      |          | "privilege::debug exit" as an
+               |                                      |          | example.
+  ComputerName |                                      | false    | Optional, an array of
+               |                                      |          | computernames to run the
+               |                                      |          | script on.
+
+Notes: This is part of the PowerSploit project https://github.com/PowerShellMafia/PowerSploit
 ```
 
 ## main
