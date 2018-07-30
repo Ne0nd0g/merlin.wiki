@@ -19,8 +19,8 @@ An example of running the script locally, using dot sourcing to read the
 ## Limitations
 It is important to note that the script is currently in the
 Proof-of-Concept stage and will call back to the Merlin server at
-127.0.0.1. Future work will facilitate specifying the value when
-executing the script.
+127.0.0.1. Future work will facilitate specifying the server URL 
+value when executing the script.
 
 One option to overcome this is to hard-code in the target Merlin server
 address into the `url` variable of the `cmd/merlinagent/main.go` prior
