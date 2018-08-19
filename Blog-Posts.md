@@ -3,10 +3,12 @@ This page is used to catalog blog posts about Merlin
 
 # Posts by Ne0nd0g
 * [Introducing Merlin — A cross-platform post-exploitation HTTP/2 Command & Control Tool](https://medium.com/@Ne0nd0g/introducing-merlin-645da3c635a)
+* [Merlin Adds Support for the QUIC protocol](https://medium.com/@Ne0nd0g/merlin-adds-support-for-the-quic-protocol-ee5f8a1e8955)
 * [Merlin 💖 JavaScript — All up in Your Browsers](https://medium.com/@Ne0nd0g/merlin-javascript-all-up-in-your-browsers-e46d6449382)
 * [Merlin Adds Module Support](https://medium.com/@Ne0nd0g/merlin-adds-module-support-f1211175412e)
 * [Merlin v0.1.4 Released — Menus &Modules](https://medium.com/@Ne0nd0g/merlin-v0-1-4-released-menus-modules-8efd1ce9ba84)
 * [Merlin Adds DLL Agent & PowerShell Invoke-Merlin Script](https://medium.com/@Ne0nd0g/merlin-adds-dll-agent-powershell-invoke-merlin-script-6127b3d7cbcd)
+* [Merlin v0.6.0 Beta Released](https://medium.com/@Ne0nd0g/merlin-v0-6-0-beta-released-7e75d3ef06a9)
 * [Practical Approach to Detecting and Preventing Web Application Attacks over HTTP/2- A SANS Master's Degree Presentation](https://www.sans.org/webcasts/practical-approach-detecting-preventing-web-application-attacks-http-2-masters-degree-presentation-106910)
 
 # External Posts
@@ -16,3 +18,5 @@ This page is used to catalog blog posts about Merlin
 # Apperances
 * [The Hacker Playbook 3: Practical Guide To Penetration Testing](https://www.amazon.com/Hacker-Playbook-Practical-Penetration-Testing/dp/1980901759/)
 * B Sides Knoxville 2018
+* [Black Hat Arsenal 2018](https://www.blackhat.com/us-18/arsenal/schedule/index.html#merlin-11986)
+* [HackTheBox - Rabbit](https://www.youtube.com/watch?v=5nnJq_IWJog) by [@ippsec](https://twitter.com/ippsec)
