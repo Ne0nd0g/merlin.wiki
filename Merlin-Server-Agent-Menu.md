@@ -30,11 +30,13 @@ Available commands:
 * [kill](#kill)
 * [main](#main)
 * [set](#set)
-* [set](#shell)
+* [shell](#shell)
 * [upload](#upload)
 
 ## cmd
 The `cmd` command is used to task the agent to run a command on the host. It is important to note that program must be in the path. This allows you to specify what shell you want to run your command in or if you just want to run the executable. For instance, `ping.exe` is in typically in the %PATH% variable on Windows and works _without_ specifying `cmd.exe`. However, the `ver` command is not an executable in the %PATH% and therefore _must_ be run from `cmd.exe`.
+
+*THIS COMMAND HAS BEEN DEPRECIATED IN FAVOR OF "shell"*
 
 Example using ping:
 ```
