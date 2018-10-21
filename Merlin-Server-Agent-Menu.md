@@ -7,6 +7,7 @@ Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» help
   COMMAND  |          DESCRIPTION           |            OPTIONS
 +----------+--------------------------------+--------------------------------+
   cmd      | Execute a command on the agent | cmd ping -c 3 8.8.8.8
+           | (DEPRECIATED)                  |
   back     | Return to the main menu        |
   download | Download a file from the agent | download <remote_file>
   info     | Display all information about  |
@@ -16,6 +17,7 @@ Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» help
   main     | Return to the main menu        |
   set      | Set the value for one of the   | maxretry, padding, skew, sleep
            | agent's options                |
+  shell    | Execute a command on the agent | cmd ping -c 3 8.8.8.8
   upload   | Upload a file to the agent     | upload <local_file>
            |                                | <remote_file>
 ```
@@ -28,6 +30,7 @@ Available commands:
 * [kill](#kill)
 * [main](#main)
 * [set](#set)
+* [set](#shell)
 * [upload](#upload)
 
 ## cmd
@@ -124,6 +127,43 @@ The `set` command is used to provide the agent with instructions on controlling 
 * [padding](#padding)
 * [skew](#skew)
 * [sleep](#sleep)
+
+## shell
+The `shell` command is used to task the agent to run a command on the host. It is important to note that program must be in the path. This allows you to specify what shell you want to run your command in or if you just want to run the executable. For instance, `ping.exe` is in typically in the %PATH% variable on Windows and works _without_ specifying `cmd.exe`. However, the `ver` command is not an executable in the %PATH% and therefore _must_ be run from `cmd.exe`.
+
+Example using ping:
+```
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» shell  ping 8.8.8.8
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» [-]Created job DTBnkIfnus for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
+[+]Results for job DTBnkIfnus
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=23ms TTL=54
+Reply from 8.8.8.8: bytes=32 time=368ms TTL=54
+Reply from 8.8.8.8: bytes=32 time=26ms TTL=54
+Reply from 8.8.8.8: bytes=32 time=171ms TTL=54
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 23ms, Maximum = 368ms, Average = 147ms
+```
+Example running `ver` _without_ `cmd.exe:
+```
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» shell ver
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» [-]Created job iOMPERNYGT for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
+[+]Results for job iOMPERNYGT
+exec: "ver": executable file not found in %PATH%
+```
+
+Example running `ver` _with_ `cmd.exe`:
+```
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» shell cmd.exe /c ver
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» [-]Created job IxVXgyIkhS for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
+[+]Results for job IxVXgyIkhS
+
+Microsoft Windows [Version 10.0.16299.64]
+```
 
 ### maxretry
 The `maxretry` control type is used to change the _maximum_ number of failed login an agent will allow before the agent quits. For the sake of this conversation, a login means establishing contact with a Merlin Server and receiving no errors. The default is 7. There is no response on the CLI after the instruction has been provided to the agent. You can verify the setting was changed using the `agent info` command.
