@@ -10,3 +10,7 @@ sudo bash;apt update;apt install p7zip-full -y;cd /opt;wget https://github.com/N
 ```
 
 If you're using 7zip from the command line, but sure to use the `x` flag so that the files are extracted into their respective directories.
+
+**The Merlin Server file download includes the compiled agents for all 3 major platforms in the `data/bin/` directory**
+
+Visit [Agent Execution Quick Start Guide](https://github.com/Ne0nd0g/merlin/wiki/Agent-Execution-Quick-Start-Guide) to launch an agent.
