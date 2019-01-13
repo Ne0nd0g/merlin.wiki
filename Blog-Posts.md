@@ -20,3 +20,8 @@ This page is used to catalog blog posts about Merlin
 * B Sides Knoxville 2018
 * [Black Hat Arsenal 2018](https://www.blackhat.com/us-18/arsenal/schedule/index.html#merlin-11986)
 * [HackTheBox - Rabbit](https://www.youtube.com/watch?v=5nnJq_IWJog) by [@ippsec](https://twitter.com/ippsec)
+* [HackTheBox - Bounty](https://www.youtube.com/watch?v=7ur4om1K98Y) by [@ippsec](https://twitter.com/ippsec)
+* [Merlin - Post Exploitation over HTTP / 2 (Part1) GERMAN](https://pentestit.de/merlin-post-exploitation-ueber-http-2-teil1/) - [(English)](https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fpentestit.de%2Fmerlin-post-exploitation-ueber-http-2-teil1%2F)
+* [Merlin - Post Exploitation over HTTP / 2 (Part 2) GERMAN](https://pentestit.de/merlin-post-exploitation-ueber-http-2-teil2/) - [(English)](https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fpentestit.de%2Fmerlin-post-exploitation-ueber-http-2-teil2%2F)
+* [An MS Office backdoor with Merlin GERMAN](https://pentestit.de/eine-ms-office-hintertuer-mit-merlin/) - [(English)](https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fpentestit.de%2Feine-ms-office-hintertuer-mit-merlin%2F) 
+  * [MS-Office Backdoor with Merlin](https://www.youtube.com/watch?v=CCPYVJgm3SA) - YouTube Video
