@@ -38,9 +38,9 @@ logged.
 * Verbose messages (those that are not a warning or error) are yellow
 and start with "[-]"
 * Success messages are green and start with "[+]"
-Informational messages are white and start with "[i]"
-Debug messages are red and start with (in all caps) "[DEBUG]". These
-messages go abover verbose logging and are used to track down problems
+* Informational messages are white and start with "[i]"
+* Debug messages are red and start with (in all caps) "[DEBUG]". These
+messages go above verbose logging and are used to track down problems
 or print out raw data.
 * Messages should be left alligned and rest against the message type
 symbol
