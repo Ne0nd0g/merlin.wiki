@@ -15,6 +15,7 @@ Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» help
                     | the agent                      |                                 
   kill              | Instruct the agent to die or   |                                 
                     | quit                           |                                 
+  ls                | List directory contents        | ls /etc                         
   main              | Return to the main menu        |                                 
   set               | Set the value for one of the   | maxretry, padding, skew, sleep  
                     | agent's options                |                                 
@@ -32,6 +33,7 @@ Available commands:
 * [execute-shellcode](#execute-shellcode)
 * [info](#info)
 * [kill](#kill)
+* [ls](#ls)
 * [main](#main)
 * [quit](#quit)
 * [set](#set)
@@ -216,6 +218,53 @@ The `kill` control type instructs the agent to exit or die. There is no response
 ```
 Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» kill
 Merlin» [-]Created job goaRNhTVTT for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
+```
+
+## ls
+The `ls` command is used to list a directory's contents using native go functions within Merlin. This command will not execute the `ls` or `dir` binary programs found on their associated host operating systems. If a directory is not specified, Merlin will list the contents of the current working directory. When specifying a Windows path, you must escape the backslash (i.e. `C:\\Temp`). Wrap file paths containing a space in quotations. Alternatively, Linux file paths with a space can be called without quotes by escaping the space (i.e. `/root/some\ folder/`)
+
+```
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» ls /var
+[-]Created job eNJKIiLXXH for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» [+]Results for job eNJKIiLXXH
+drwxr-xr-x      2019-02-06 00:05:17     4096    backups
+drwxr-xr-x      2018-12-24 14:40:14     4096    cache
+dgtrwxrwxrwx    2019-02-06 00:05:16     4096    crash
+drwxr-xr-x      2019-01-17 21:24:30     4096    lib
+dgrwxrwxr-x     2018-04-24 04:34:22     4096    local
+Lrwxrwxrwx      2018-11-07 21:33:01     9       lock
+drwxrwxr-x      2019-02-06 00:05:39     4096    log
+dgrwxrwxr-x     2018-07-24 23:03:56     4096    mail
+dgtrwxrwxrwx    2018-07-24 23:09:50     4096    metrics
+drwxr-xr-x      2018-07-24 23:03:56     4096    opt
+Lrwxrwxrwx      2018-11-07 21:33:01     4       run
+drwxr-xr-x      2018-11-07 21:45:43     4096    snap
+drwxr-xr-x      2018-11-07 21:38:04     4096    spool
+dtrwxrwxrwx     2019-02-06 00:05:38     4096    tmp
+
+```
+
+```
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» ls "C:\\Program Files (x86)\\"
+[-]Created job ggQPFQhTrC for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» [+]Results for job ggQPFQhTrC
+drwxrwxrwx      2018-09-15 00:42:33     0       Common Files
+drwxrwxrwx      2019-01-10 07:31:32     0       GnuWin32
+drwxrwxrwx      2018-12-25 04:29:02     0       Immunity Inc
+drwxrwxrwx      2018-09-15 02:08:27     0       Internet Explorer
+drwxrwxrwx      2018-09-15 00:33:50     0       Microsoft.NET
+drwxrwxrwx      2018-09-15 02:07:46     0       Windows Defender
+drwxrwxrwx      2018-12-27 12:42:42     0       Windows Kits
+drwxrwxrwx      2018-09-15 00:33:53     0       Windows Mail
+drwxrwxrwx      2018-12-16 13:15:58     0       Windows Media Player
+drwxrwxrwx      2018-09-15 02:10:06     0       Windows Multimedia Platform
+drwxrwxrwx      2019-01-10 08:18:11     0       Windows Photo Viewer
+drwxrwxrwx      2018-09-15 02:10:06     0       Windows Portable Devices
+drwxrwxrwx      2018-09-15 00:33:50     0       Windows Sidebar
+drwxrwxrwx      2018-09-15 00:33:50     0       WindowsPowerShell
+-rw-rw-rw-      2018-09-15 00:31:34     174     desktop.ini
+drwxrwxrwx      2018-09-15 00:42:33     0       windows nt
+
 ```
 
 ## quit
