@@ -17,7 +17,7 @@ Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» help
                     | quit                           |                                 
   ls                | List directory contents        | ls /etc                         
   main              | Return to the main menu        |                                 
-  set               | Set the value for one of the   | maxretry, padding, skew, sleep  
+  set               | Set the value for one of the   | killdate, maxretry, padding, skew, sleep  
                     | agent's options                |                                 
   shell             | Execute a command on the agent | shell ping -c 3 8.8.8.8       
   status            | Print the current status of    |                                 
@@ -208,6 +208,7 @@ Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» info
 | Agent Wait Time Skew      | 5                                             |
 | Agent Message Padding Max | 4096                                          |
 | Agent Max Retries         | 7                                             |
+| Agent Kill Date           | 1970-01-01T00:00:00Z                          |
 | Agent Failed Logins       | 0                                             |
 +---------------------------+-----------------------------------------------+
 ```
@@ -272,10 +273,26 @@ The `quit` command is used to exit out of the Merlin Server application. This is
 
 ## set
 The `set` command is used to provide the agent with instructions on controlling itself and/or its configuration. There are several control types to include:
+* [killdate](#killdate)
 * [maxretry](#maxretry)
 * [padding](#padding)
 * [skew](#skew)
 * [sleep](#sleep)
+
+### killdate
+Killdate is a UNIX timestamp that denotes a time the executable will not run after (if it is 0 it will not be used). Killdate is checked before the agent performs each checkin, including before the initial checkin. 
+
+Killdate can be set in the agent/agent.go file before compiling, in the New function instantiation of a new agent. One scenario for using the killdate feature is an agent is persisted as a service and you want it to stop functioning after a certain date, in case the target organization fails to remediate the malicious service. Using killdate here would stop the agent from functioning after a certain specified UNIX system time.
+
+The Killdate can also be set or changed for running agents using the `set killdate` command from the agent menu. This will only modify the killdate for the running agent in memory and will not update the compiled binary file. http://unixtimestamp.50x.eu/ can be used to generate a UNIX timestamp.
+
+A UNIX timestamp of `0` will read like `1970-01-01T00:00:00Z` in the agent info table.
+
+Example:
+```
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» set killdate 811123200
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» [-]Created job utpISXXXbl for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
+```
 
 ### maxretry
 The `maxretry` control type is used to change the _maximum_ number of failed login an agent will allow before the agent quits. For the sake of this conversation, a login means establishing contact with a Merlin Server and receiving no errors. The default is 7. There is no response on the CLI after the instruction has been provided to the agent. You can verify the setting was changed using the `agent info` command.
