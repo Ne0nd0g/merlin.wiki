@@ -72,3 +72,4 @@ Thank you to everyone that has contributed to Merlin. Your contributions
 * [@ahhh](https://github.com/ahhh)
 * [@twigatech](https://github.com/twigatech)
 * [@audibleblink](https://github.com/audibleblink)
+* [@C_Sto](https://github.com/C-Sto)
