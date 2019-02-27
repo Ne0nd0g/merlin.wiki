@@ -6,6 +6,7 @@ Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» help
 
        COMMAND      |          DESCRIPTION           |            OPTIONS              
 +-------------------+--------------------------------+--------------------------------+
+  cd                | Change directories             | cd ../../ OR cd c:\\Users       
   cmd               | Execute a command on the agent | cmd ping -c 3 8.8.8.8           
                     | (DEPRECIATED)                  |                                 
   back              | Return to the main menu        |                                 
@@ -15,7 +16,9 @@ Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» help
                     | the agent                      |                                 
   kill              | Instruct the agent to die or   |                                 
                     | quit                           |                                 
-  ls                | List directory contents        | ls /etc                         
+  ls                | List directory contents        | ls /etc OR ls C:\\Users              
+  pwd               | Display the current working    | pwd                             
+                    | directory                      |                                                        
   main              | Return to the main menu        |                                 
   set               | Set the value for one of the   | killdate, maxretry, padding, skew, sleep  
                     | agent's options                |                                 
@@ -27,6 +30,7 @@ Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» help
 ```
 
 Available commands:
+* [cd](#cd)
 * [cmd](#cmd)
 * [back](#back)
 * [download](#download)
@@ -35,11 +39,30 @@ Available commands:
 * [kill](#kill)
 * [ls](#ls)
 * [main](#main)
+* [pwd](#pwd)
 * [quit](#quit)
 * [set](#set)
 * [shell](#shell)
 * [status](#status)
 * [upload](#upload)
+
+## cd
+The `cd` command is used to change the current working directory the Merlin agent is using. Relative paths can be used (i.e. `./../` or `downloads\\Merlin`). This command uses native Go and will not execute the `cd` binary program found on the host operating system.
+>The `\` in a Windows directory must be escaped like `C:\\Windows\\System32`.
+
+Example:
+```
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» cd /usr/bin
+[-]Created job evtawDqBWa for agent a98e6175-7799-47fb-abf0-32534a9191f0 at 2019-02-27T01:03:57Z
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» [+]Results for job evtawDqBWa at 2019-02-27T01:03:59Z
+Changed working directory to /usr/bin
+```
+```
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» cd "C:\\Program Files (x86)\\"
+[-]Created job gwFQhcsKJi for agent c1090dbc-f2f7-4d90-a241-86e0c0217786 at 2019-02-27T01:17:26Z
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» [+]Results for job gwFQhcsKJi at 2019-02-27T01:17:30Z
+Changed working directory to C:\Program Files (x86)
+```
 
 ## cmd
 The `cmd` command is used to task the agent to run a command on the host. It is important to note that program must be in the path. This allows you to specify what shell you want to run your command in or if you just want to run the executable. For instance, `ping.exe` is in typically in the %PATH% variable on Windows and works _without_ specifying `cmd.exe`. However, the `ver` command is not an executable in the %PATH% and therefore _must_ be run from `cmd.exe`.
@@ -222,12 +245,14 @@ Merlin» [-]Created job goaRNhTVTT for agent c1090dbc-f2f7-4d90-a241-86e0c021778
 ```
 
 ## ls
-The `ls` command is used to list a directory's contents using native go functions within Merlin. This command will not execute the `ls` or `dir` binary programs found on their associated host operating systems. If a directory is not specified, Merlin will list the contents of the current working directory. When specifying a Windows path, you must escape the backslash (i.e. `C:\\Temp`). Wrap file paths containing a space in quotations. Alternatively, Linux file paths with a space can be called without quotes by escaping the space (i.e. `/root/some\ folder/`)
+The `ls` command is used to list a directory's contents using native Go functions within Merlin. This command will not execute the `ls` or `dir` binary programs found on their associated host operating systems. If a directory is not specified, Merlin will list the contents of the current working directory. When specifying a Windows path, you must escape the backslash (i.e. `C:\\Temp`). Wrap file paths containing a space in quotations. Alternatively, Linux file paths with a space can be called without quotes by escaping the space (i.e. `/root/some\ folder/`). Relative paths can be used (i.e. `./../` or `downloads\\Merlin`) and they are resolved to their absolute path.
 
 ```
 Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» ls /var
 [-]Created job eNJKIiLXXH for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
 Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» [+]Results for job eNJKIiLXXH
+Directory listing for: /var
+
 drwxr-xr-x      2019-02-06 00:05:17     4096    backups
 drwxr-xr-x      2018-12-24 14:40:14     4096    cache
 dgtrwxrwxrwx    2019-02-06 00:05:16     4096    crash
@@ -249,9 +274,9 @@ dtrwxrwxrwx     2019-02-06 00:05:38     4096    tmp
 Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» ls "C:\\Program Files (x86)\\"
 [-]Created job ggQPFQhTrC for agent c1090dbc-f2f7-4d90-a241-86e0c0217786
 Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» [+]Results for job ggQPFQhTrC
+Directory listing for: C:\Program Files (x86)
+
 drwxrwxrwx      2018-09-15 00:42:33     0       Common Files
-drwxrwxrwx      2019-01-10 07:31:32     0       GnuWin32
-drwxrwxrwx      2018-12-25 04:29:02     0       Immunity Inc
 drwxrwxrwx      2018-09-15 02:08:27     0       Internet Explorer
 drwxrwxrwx      2018-09-15 00:33:50     0       Microsoft.NET
 drwxrwxrwx      2018-09-15 02:07:46     0       Windows Defender
@@ -375,6 +400,18 @@ Example:
 Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» main
 Merlin»
 ```
+
+## pwd
+The `pwd` command uses native Go to get and return the current working directory.
+
+Example:
+```
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» pwd
+[-]Created job JweUayTyTv for agent c1090dbc-f2f7-4d90-a241-86e0c0217786 at 2019-02-27T01:14:17Z
+Merlin[agent][c1090dbc-f2f7-4d90-a241-86e0c0217786]» [+]Results for job JweUayTyTv at 2019-02-27T01:14:28Z
+Current working directory: C:\Users\Joe
+```
+
 ## status
 The `status` command is used to simply print if the Merlin Agent is Active, Delayed, or Dead to the screen. This becomes useful when you come back to Merlin after a couple of hours or if you want to see if your shell has died.
 
