@@ -18,6 +18,8 @@ This page is used to catalog blog posts about Merlin
 * [Merlin for Red Teams](http://lockboxx.blogspot.com/2018/02/merlin-for-red-teams.html)
 * [Intro to Using GScript for Red Teams](http://lockboxx.blogspot.com/2018/02/intro-to-using-gscript-for-red-teams.html)
 * [Merlin The (C2) Wizard!](https://bestestredteam.com/2019/01/15/merlin-the-c2-wizard/)
+* [Command and Control Guide to Merlin](https://www.hackingarticles.in/command-and-control-guide-to-merlin)
+* [C2 Agent Comparison](https://threatexpress.com/blogs/2019/c2-agent-comparison/)
 
 # Apperances
 * [The Hacker Playbook 3: Practical Guide To Penetration Testing](https://www.amazon.com/Hacker-Playbook-Practical-Penetration-Testing/dp/1980901759/)
