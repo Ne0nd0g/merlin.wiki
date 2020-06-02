@@ -44,7 +44,7 @@ Some examples of building Merlin with Make include:
 
 An update made in version **0.6.6** enables the ability to hardcode the URL the Merlin Agent connects back to at compile time when using make. To use this functionality, specify `URL=https://malware.domain.com:443/` after the make command for any of the agent compile instructions (see example below).
 
-`make windows-agent URL=https://malware.domain.com:443/`
+`make agent-windows URL=https://malware.domain.com:443/`
 
 ## Hardcoded C2 server
 By default, the Merlin Agent is configured to connect to the Merlin Server at `https://127.0.0.1:443/`. The target URL can be changed at runtime by using the `-url` flag. Alternatively, Merlin Agent can be compiled to use a different target URL to prevent from having to specify one at run time. To compile Merlin Agent with a different target URL, use the `-X main.url=https://merlin.acme.com:443/` within the `-ldflags` when using `go build`.
