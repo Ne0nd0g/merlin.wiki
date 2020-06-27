@@ -5,6 +5,7 @@
 # Quick Start
 * [Agent](https://github.com/Ne0nd0g/merlin/wiki/Agent-Execution-Quick-Start-Guide)
 * [Server](https://github.com/Ne0nd0g/merlin/wiki/Server-Execution-Quick-Start-Guide)
+* [Modules](https://github.com/Ne0nd0g/merlin/wiki/Modules)
 
 # Merlin Server
 * Commands
@@ -25,3 +26,6 @@
 # Misc
 * [Building or Running from source](https://github.com/Ne0nd0g/merlin/wiki/Building-or-Running-from-Source)
 * [Contributing](https://github.com/Ne0nd0g/merlin/wiki/Contributions)
+
+# Modules
+* [Structure](https://github.com/Ne0nd0g/merlin/wiki/Module-Structure)
